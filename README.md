@@ -2,6 +2,8 @@
 
 Display scannable QR codes directly in your terminal.
 
+![demo](assets/demo.png)
+
 ## Install
 
 ```bash
